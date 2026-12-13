@@ -1,0 +1,42 @@
+# Generated/modified by AI RooCode 3.54.0, used model google/claude-sonnet-4-5
+# MkDocs configuration template for technical documentation
+# Note: Diagrams are pre-rendered to SVG during documentation generation
+
+site_name: '{{APP_NAME}} Technical Documentation'
+use_directory_urls: false
+docs_dir: docs
+
+theme:
+  name: material
+  palette:
+    scheme: default
+  features:
+    - toc.integrate
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - pymdownx.betterem
+  - toc:
+      toc_depth: 4
+  - tables
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - awesome-pages
+  - print-site:
+      toc_depth: 4
+      enumerate_headings: false
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript: []

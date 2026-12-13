@@ -1,0 +1,63 @@
+/* Generated/modified by AI RooCode 3.54.0, used model google/claude-sonnet-4-5 */
+
+/* Fix for Mermaid stateDiagram transition lines not showing */
+.statediagram .transition {
+    stroke: #333333 !important;
+    stroke-width: 1px !important;
+    fill: none !important;
+}
+
+/* Ensure edge paths are visible */
+.statediagram .edgePath path {
+    stroke: #333333 !important;
+    stroke-width: 1px !important;
+    fill: none !important;
+}
+
+/* Navigation menu styling improvements */
+/* Indent nested navigation items - using margin for better visibility */
+.md-nav--secondary .md-nav__item {
+    margin-left: 0 !important;
+}
+
+.md-nav--secondary .md-nav__item .md-nav__item {
+    margin-left: 1.5rem !important;
+}
+
+.md-nav--secondary .md-nav__item .md-nav__item .md-nav__item {
+    margin-left: 3rem !important;
+}
+
+/* Alternative: indent using padding on links */
+.md-nav--secondary .md-nav__item .md-nav__link {
+    padding-left: 1.5rem !important;
+}
+
+.md-nav--secondary .md-nav__item .md-nav__item .md-nav__link {
+    padding-left: 3rem !important;
+}
+
+/* Make all navigation links same font size */
+.md-nav__link {
+    font-size: 0.8rem !important;
+    font-weight: normal !important;
+}
+
+/* Section headers (Doc, Rule, Security, etc.) slightly larger */
+.md-nav__item--section > .md-nav__link,
+.md-nav__item--nested > .md-nav__link {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Active/current page styling */
+.md-nav__link--active {
+    font-weight: 600 !important;
+}
+
+/* Ensure nested items are visible */
+.md-nav__item--nested .md-nav {
+    display: block !important;
+}

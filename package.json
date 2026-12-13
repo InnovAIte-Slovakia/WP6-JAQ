@@ -1,0 +1,13 @@
+{
+  "name": "@innovaite-slovakia/jaq",
+  "version": "1.1.0",
+  "description": "Kilo skills for testing tasks",
+  "bin": "./install/init.js",
+  "keywords": [
+    "kilo",
+    "skills",
+    "tests"
+  ],
+  "author": "InnovAIte Slovakia",
+  "license": "Apache-2.0"
+}
